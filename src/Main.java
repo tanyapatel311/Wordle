@@ -1,4 +1,3 @@
-
 import control.WordleController;
 import dictionary.DictionaryApiDevClient;
 import model.WordleModel;

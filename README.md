@@ -3,8 +3,11 @@
 ## Developer
 -Tanya Patel
 
+## DEMO VIDEO
+https://youtu.be/aIYu9iKVlmo
+
 ## How to Run
-1. Clone repository:
+1. Clone repository: 
 2. Open in preferred IDE. Ensure **Java 21 (JDK)** is selected as the project SDK.
 4. Run `Main.java` (make sure you use the dropdown and click "Run Java")
 
