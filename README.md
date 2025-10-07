@@ -1,4 +1,4 @@
-# Wordle — MVC (Swing) with Online Guess Validation
+# Wordle Remake (with Swing)
 
 ## Developer
 -Tanya Patel
